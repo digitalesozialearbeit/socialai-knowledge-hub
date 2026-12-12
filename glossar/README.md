@@ -1,6 +1,6 @@
 # Glossar
 
-Dieses Glossar sammelt rund hundert Begriffe rund um Künstliche Intelligenz, Fairness und Soziale Arbeit – von „AI Act" über „Bias" und „Konfabulation" bis „Vulnerabilität". Es ist als Nachschlagewerk gedacht: für den schnellen Blick zwischendurch, als Begleitung in Workshops und als gemeinsame Sprache rund um das Thema. Du musst die Begriffe nicht der Reihe nach lesen – schau einfach nach, was dir gerade begegnet.
+Das Glossar erläutert Begriffe zu Künstlicher Intelligenz, Fairness und Sozialer Arbeit. Es dient als Nachschlagewerk für die Praxis und als gemeinsame Arbeitsgrundlage in den Workshops.
 
 > [!TIP]
 > So findest du dich zurecht:

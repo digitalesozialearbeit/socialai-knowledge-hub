@@ -4,13 +4,13 @@ This file provides guidance to Claude Code (claude.ai/code) when working with co
 
 ## Project
 
-Internal Knowledge Hub for the SocialAI research project (FFG Laura Bassi 4.0, 02/2026 -- 01/2029). Five consortium partners collaborate on AI equity in social work. The hub is a docsify-based documentation site hosted on GitHub Pages.
+Public repository for the project team’s Knowledge Hub for the SocialAI research project (FFG Laura Bassi 4.0, February 2026 to January 2029). Five consortium partners collaborate on AI equity in social work. The hub is a docsify-based documentation site hosted on GitHub Pages.
 
 ## Tech Stack
 
 - **Docsify v4** -- no build step, client-side Markdown rendering, all config in `index.html`
 - **GitHub Pages** -- deployed from repo root on `main` branch (not `/docs`)
-- **No dependencies** -- no `package.json`, no `npm install`. All libraries loaded via CDN
+- The site loads browser libraries via CDN. Previewing it requires no local npm package installation. The PDF converter uses Docling.
 
 ## Local Preview
 
@@ -23,6 +23,7 @@ npx docsify-cli serve .
 
 - `python scripts/check-links.py` -- validates all internal Markdown links (docsify-aware path resolution)
 - `python scripts/convert_pdfs.py` -- converts PDFs in `docs/sources/pdf/` to Markdown via docling
+- `scripts/sync-glossar.py` reads `glossar/README.md` and strips editorial notes only in the separate workshop copy. The source remains visible in this repository.
 
 ## Architecture
 
@@ -39,9 +40,9 @@ Content served by docsify lives at the repo root:
 - `recht/` -- legal/compliance (AI Act, DSGVO)
 - `assets/` -- images, surveys
 
-### Promptotyping Docs (not part of site)
+### Project documentation
 
-`docs/` contains internal planning documents that are **not rendered by docsify**:
+The sidebar omits the planning documents under `docs/`. Tracked files remain accessible in the public repository. Local material under `docs/intern/` is git-ignored.
 
 - `docs/knowledge.md` -- authoritative project knowledge distilled from PDFs and meetings
 - `docs/requirements.md` -- epics and user stories

@@ -3,7 +3,7 @@
 Rechtliche Informationen zum Einsatz von Künstlicher Intelligenz in der Sozialen Arbeit. Die Inhalte werden vom [Research Institute](https://researchinstitute.at) (RI) erarbeitet und im Rahmen der Arbeitspakete AP 2, AP 3, AP 5 und AP 8 bereitgestellt.
 
 > [!NOTE]
-> Dieser Bereich wird laufend mit rechtlichen Informationen ergänzt. Die erste Wissensseite ist aus dem Innovationsworkshop Recht (30.06.2026) entstanden: **[KI und Recht: Grundlagen für die Soziale Arbeit](/recht/ki-recht-grundlagen.md)**.
+> Die [Workshopunterlagen zu KI und Recht](/recht/ki-recht-grundlagen.md) vom 30. Juni 2026 behandeln beide Regelwerke. Die folgenden Listen zeigen, welche Vertiefungen geplant sind.
 
 ---
 
@@ -39,9 +39,9 @@ Geplante Inhalte:
 
 | Thema | Status | Quelle |
 |-------|--------|--------|
-| AI Act -Pflichten für Soziale Arbeit | Erste Zusammenfassung: [KI und Recht](/recht/ki-recht-grundlagen.md) | RI (AP 3, AP 5) |
-| DSGVO im KI-Kontext | Erste Zusammenfassung: [KI und Recht](/recht/ki-recht-grundlagen.md) | RI (AP 3) |
-| Urheberrecht und KI-generierte Inhalte | Erste Zusammenfassung: [KI und Recht](/recht/ki-recht-grundlagen.md) | RI |
+| Pflichten nach dem AI Act in der Sozialen Arbeit | Erste Zusammenfassung im Workshop | RI (AP 3, AP 5) |
+| DSGVO im KI-Kontext | Erste Zusammenfassung im Workshop | RI (AP 3) |
+| Urheberrecht und KI-generierte Inhalte | Erste Zusammenfassung im Workshop | RI |
 | Informationsmaterialien für Führungskräfte | Offen | RI (AP 3) |
 | Rechtliche Aspekte des Prompting-Frameworks | Offen | RI (AP 5) |
 | Rechtswissenschaftliches Review (Teil des Literatur-Reviews) | Offen | RI (AP 2) |

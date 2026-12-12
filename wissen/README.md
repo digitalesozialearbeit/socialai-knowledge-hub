@@ -1,9 +1,9 @@
 # Wissen
 
-Hier werden Projektergebnisse gesammelt, sobald die jeweiligen Arbeitspakete abgeschlossen sind. Diese Seite dient als Einstiegspunkt für alle Wissensartikel, Zusammenfassungen und Forschungsergebnisse des SocialAI-Projekts.
+Hier findest du Materialien aus den Innovationsworkshops, wissenschaftliche Veröffentlichungen und Entwürfe.
 
 > [!NOTE]
-> Dieser Bereich wird im Laufe des Projekts kontinuierlich mit Inhalten gefüllt. Erste Inhalte liegen vor (Anwendungsfelder, Workshop-Erkenntnisse, Papers); der nächste größere Schub folgt mit dem Literatur-Review (AP 2, Ende 2026).
+> Die [Arbeitspakete](/projekt/arbeitspakete.md) geben den zeitlichen Rahmen für die geplanten Inhalte an. Ein Plantermin sagt nichts über die Freigabe eines Ergebnisses aus.
 
 ---
 
@@ -34,7 +34,7 @@ Hier werden Projektergebnisse gesammelt, sobald die jeweiligen Arbeitspakete abg
 ## Unveröffentlichtes Arbeitspapier
 
 > [!NOTE]
-> Der folgende Text ist ein **unveröffentlichter Entwurf**. Er dient der internen Dokumentation und ist nicht zitierfähig.
+> Der folgende Text ist ein unveröffentlichter Entwurf. Er ist über das Repository zugänglich und nicht zur Zitation vorgesehen.
 
 - [Pollin et al. (2026): Deep-Research-gestützte Literature Reviews im Praxistest](wissen/papers/pollin-et-al-2026-abstract-deep-research-literature-reviews.md) - Methodisches Experiment mit LLM-gestützten Literature Reviews
 
@@ -44,7 +44,7 @@ Hier werden Projektergebnisse gesammelt, sobald die jeweiligen Arbeitspakete abg
 
 Die folgenden Themenfelder sind für das Projekt zentral und werden mit Fortschritt der Arbeitspakete dokumentiert:
 
-- **Bias in generativer KI** -Typen, Mechanismen und Auswirkungen auf die Soziale Arbeit
-- **Prompting-Strategien zur Bias-Reduktion** -Experimentell erprobte Ansätze
-- **Intersektionalität und KI** -Operationale Definition und praktische Relevanz
-- **Prompt-Patterns für die Soziale Arbeit** -Praxistaugliche Vorlagen und Frameworks
+- Welche Formen von Bias können in der Sozialen Arbeit auftreten?
+- Welche Prompting-Strategien wurden zur Reduktion von Bias erprobt?
+- Wie lässt sich Intersektionalität in der Analyse von KI berücksichtigen?
+- Welche Prompt-Vorlagen eignen sich für Aufgaben der Sozialen Arbeit?
