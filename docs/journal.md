@@ -1,5 +1,11 @@
 # Journal: SocialAI Knowledge Hub
 
+## 2026-12-22: Zwei Entwürfe vom Hub genommen
+
+Die Pilotstudie zu diversitätssensiblen Prompts und der Konferenzabstract dazu stehen vorerst nicht mehr auf dem Hub. An ihren Adressen steht ein Hinweis, dass der Text zurückgezogen ist und überarbeitet wird. Die Übersichtsseite Wissen verlinkt sie nicht mehr. Paper-Entwürfe und Konferenzabstracts sind laut `requirements.md` kein Inhalt des Hubs. Der Wortlaut ist außerhalb des Hubs gesichert.
+
+---
+
 ## 2026-11-24: Gespräch mit dem Hersteller der 4Raum-Doku-Software
 
 Der Action Point aus Protokoll 7 (06.10.), die 4Raum-Doku-Software gemeinsam durchzugehen, ist erledigt. Das Gespräch lief am 24.11.2026 online, mit Martin (er hat den Termin eingefädelt), Sabine, Susi und Christian. Google-Recorder-Aufnahme „24. Nov. um 10-00“ (113:05 min) mit Whisper large-v3 transkribiert (1438 Segmente) und mit dem Recorder-Text zu einem bereinigten Transkript zusammengeführt. Dazu kommt ein internes Protokoll, beides unter `docs/intern/meetings/` mit dem Datum 2026-11-24 im Dateinamen. Zehn Stellen zu Zahlen, Modellnamen, Hosting, Protokollierung und Datenrechten wurden an Ausschnitten aus dem Audio neu transkribiert und geprüft (Liste im Header des Transkripts), der Rest nicht. Rohtranskripte, Audio und Zip sind lokal gelöscht, das Audio liegt nur noch in Google Recorder.

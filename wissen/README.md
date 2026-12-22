@@ -31,13 +31,11 @@ Hier werden Projektergebnisse gesammelt, sobald die jeweiligen Arbeitspakete abg
 
 - [Sackl-Sharif et al. (2025): Zur ambivalenten Nutzung von KI in der Kinder- und Jugendarbeit aus einer geschlechter- und diversitätsreflektierenden Perspektive](wissen/papers/sackl-sharif-et-al-2025-ambivalente-ki-nutzung-jugendarbeit.md) - Ergebnisse des Vorgängerprojekts AI@youthwork zu Gender, Diversität und Bias in der KI-Nutzung
 
-## Unveröffentlichte Arbeitspapiere
+## Unveröffentlichtes Arbeitspapier
 
 > [!NOTE]
-> Die folgenden Texte sind **unveröffentlichte Entwürfe**. Sie dienen der internen Dokumentation und sind nicht zitierfähig.
+> Der folgende Text ist ein **unveröffentlichter Entwurf**. Er dient der internen Dokumentation und ist nicht zitierfähig.
 
-- [Pollin et al. (2025): Wenn gute Absichten nach hinten losgehen](wissen/papers/pollin-et-al-2025-pilotstudie-bias-diversitaetssensible-prompts.md) - FAIR-SW-Bench Pilotstudie, Diversitäts-Instruktions-Paradox
-- [Pollin et al. (2026): Konferenzabstract FAIR-SW-Bench](wissen/papers/pollin-et-al-2026-konferenzabstract-fair-sw-bench.md) - Kompakte Zusammenfassung der Pilotstudie
 - [Pollin et al. (2026): Deep-Research-gestützte Literature Reviews im Praxistest](wissen/papers/pollin-et-al-2026-abstract-deep-research-literature-reviews.md) - Methodisches Experiment mit LLM-gestützten Literature Reviews
 
 ---
